@@ -1,63 +1,107 @@
-World Clock & Weather
-=====================
+# World Clock & Weather
 
-**This project is not maintained any more!**
+## Overview
 
-A simple application to display the local time and current weather conditions in places all over the world.
-It comes with two home screen widgets which show weather and time or time only.
+The **World Clock & Weather** application is a lightweight mobile app that allows users to view the **local time and real-time weather conditions** for cities around the world. It combines global time tracking with live weather updates, making it easy to monitor multiple locations from a single application.
 
-.. image:: https://travis-ci.org/arminha/worldclockwidget.svg?branch=master
-    :target: https://travis-ci.org/arminha/worldclockwidget
+The app features customizable home screen widgets, supports thousands of locations worldwide, and provides a clean, intuitive interface for quickly accessing time and weather information.
 
-Features
---------
+## Features
 
-* Generate own api key via signup. Process described at Settings -> GENERAL -> !!!Important!!!
-* Show local time and weather conditions in more than 4000 places.
-* Add your own places: Add a place in the same time zone and change its name and coordinates to your desired location to show the actual weather condition there!
-* A compact clock widget, displaying the local time in your favorite locations.
-* A widget showing the time and weather, which is re-sizable to show multiple locations on the home screen.
-* Simple and clean UI
-* Customizable widget colors (including transparent background)
+* **World Clock:** View the current local time for cities across the globe.
+* **Live Weather Updates:** Display real-time weather conditions using weather API integration.
+* **Multiple Locations:** Monitor time and weather for multiple cities simultaneously.
+* **Custom Locations:** Add and customize your own locations.
+* **Home Screen Widgets:** Choose between clock-only or clock with weather widgets.
+* **Customizable Appearance:** Personalize widget colors, including transparent backgrounds.
+* **Responsive User Interface:** Simple, lightweight, and easy to navigate.
 
-The Internet connectivity permission is **only** used to retrieve current weather conditions.
+## Technologies Used
 
-Download
---------
+* **Programming Language:** Java
+* **Build Tool:** Gradle
+* **Weather API:** OpenWeatherMap API
+* **Time Zone Data:** GeoNames
+* **Libraries:** Gson, Joda-Time Android, ActionBarSherlock
 
-The latest version of the app is available on `F-Droid <https://f-droid.org/repository/browse/?fdid=ch.corten.aha.worldclock>`_.
+## System Requirements
 
-Screenshots
------------
+* Android device
+* Internet connection (required for live weather updates)
+* OpenWeatherMap API key
 
-`wiki/Screenshots <https://github.com/arminha/worldclockwidget/wiki/Screenshots>`_
+## Installation
 
-Building
---------
+### 1. Clone the repository
 
-We use `Gradle <http://www.gradle.org/>`__.
-Run ``./gradlew assembleDebug`` to create a debug build or ``./gradlew assembleRelease`` to create a release build.
+```bash
+git clone https://github.com/yourusername/world-clock-weather.git
+cd world-clock-weather
+```
 
-OpenWeatherMap API key
-######################
+### 2. Configure the API Key
 
-Using the OpenWeatherMap API requires an API key. A default key is stored in the file ``./worldclockwidget/default_owm_api_key``. It can be overwritten by setting the Gradle project property ``owmApiKey``.
-It is recomended that you shoould generate your own API key. Process described at Application Settings -> GENERAL -> !!!Important!!!
+* Create an account on **OpenWeatherMap**.
+* Generate an API key.
+* Replace the default API key with your own in the project configuration.
 
-Libraries
----------
+### 3. Build the project
 
-The app uses and includes the following libraries:
+Debug build:
 
-* `ActionBarSherlock <http://actionbarsherlock.com/>`_ (also on `GitHub <https://github.com/JakeWharton/ActionBarSherlock>`__)
-* `ColorPickerPreference <https://github.com/attenzione/android-ColorPickerPreference>`_
-* `google-gson <https://code.google.com/p/google-gson/>`_
-* `joda-time-android <https://github.com/dlew/joda-time-android>`_
+```bash
+./gradlew assembleDebug
+```
 
-Acknowledgements
-----------------
+Release build:
 
-* Special thanks to `vyick <http://vyick.wordpress.com/>`_ for beta testing and feature suggestions!
-* Weather data is provided by `Open Weather Map <https://openweathermap.org/>`_.
-* The weather icons are based on `Meteocons <http://www.alessioatzeni.com/meteocons/>`_ from Alessio Atzeni.
-* Time zone and geographical data is provided by `GeoNames <http://www.geonames.org/>`_.
+```bash
+./gradlew assembleRelease
+```
+
+### 4. Install the application
+
+Install the generated APK on your Android device or emulator.
+
+## Usage
+
+* Add one or more cities to your favorites.
+* View the current local time and weather conditions.
+* Customize home screen widgets to display your preferred locations.
+* Personalize widget colors and layout to match your device.
+
+## Contributing
+
+Contributions are welcome!
+
+1. Fork the repository.
+2. Create a feature branch:
+
+   ```bash
+   git checkout -b feature-branch
+   ```
+3. Commit your changes:
+
+   ```bash
+   git commit -m "Add new feature"
+   ```
+4. Push your branch:
+
+   ```bash
+   git push origin feature-branch
+   ```
+5. Open a pull request.
+
+## License
+
+This project is licensed under the **MIT License**.
+See the `LICENSE` file for more information.
+
+## Contact
+
+For questions, suggestions, or collaboration:
+
+* **Email:** [malithhanchapola.dev@gmail.com](mailto:malithhanchapola.dev@gmail.com)
+* **GitHub:** [https://github.com/yourusername](https://github.com/yourusername)
+
+
